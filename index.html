@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Desafio: Cofre Secreto</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <main class="container" id="caixa-principal">
+    <h1>Cofre Secreto </h1>
+   <p class="subtitulo"> <strong> Descubra a senha de números entre 1 e 50</strong>.</p>
+
+    <!-- Área da imagem do cofre -->
+    <div class="area-cofre" id="area-cofre">
+     
+      <img id="img-cofre" src="cofrefechado.png" alt="Cofre Fechado" />
+    </div>
+
+    <!-- Contador e alerta visual -->
+    <div class="info-tentativas">
+      <span>Tentativas restantes: <strong id="tentativas-restantes">7</strong></span>
+      <p id="alerta-poucas-tentativas" class="escondido">⚠️ Atenção! Restam apenas 2 tentativas!</p>
+    </div>
+
+    <!-- Controles do jogo -->
+    <div class="controles">
+      <input 
+        type="number" 
+        id="input-senha" 
+        min="1" 
+        max="50" 
+        placeholder="Digite (1 a 50)" 
+      />
+      <button id="btn-tentar">Abrir Cofre</button>
+    </div>
+
+    <!-- Mensagem de orientação -->
+    <p id="mensagem-dica">Digite um número para começar.</p>
+
+    <button id="btn-reiniciar" class="btn-secundario">Reiniciar / Nova Senha</button>
+  </main>
+
+  <!-- Caixa de sucesso ou fim de jogo -->
+  <div id="overview" class="overview escondido">
+    <div class="caixa-suspensa">
+      <img id="img-cofre-modal" src="cofreaberto.png" alt="Cofre Aberto" />
+      <h2 id="titulo-modal">Cofre desbloqueado!</h2>
+      <p id="texto-tentativas">Você conseguiu em 0 tentativas.</p>
+      <button id="btn-jogar-novamente">Jogar Novamente</button>
+    </div>
+  </div>
+
+  <script src="sketch.js"></script>
+</body>
+</html>
